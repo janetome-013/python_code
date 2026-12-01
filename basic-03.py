@@ -35,7 +35,6 @@ print("PI={:10.3f}".format(math.pi))
 print("PI={:6.0f}".format(math.pi))
 print("PI={:.3f}".format(math.pi))
 
-
 # f-string python3.6以上版本
 print("4"+".."*10)
 print(f"{name}的成績是{score}")
