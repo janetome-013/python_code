@@ -42,3 +42,11 @@ test()
 #@timer_decorator 可以輕鬆應用到多個函式，不影響[原始程式碼/邏輯]
 #wrapper 負責計算時間，讓 slow_function 保持簡潔[且專注於核心功能]
 #這樣的 decorator 讓程式碼更乾淨、可讀性更高，也[更容易維護
+
+################################################
+@timer_decorator
+def test2():
+    time.sleep(6)
+    print("test2 decorator.....")
+
+test2()
